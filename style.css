@@ -620,14 +620,14 @@ textarea { resize: vertical; min-height: 130px; }
 }
 
 /* Unify subpages with homepage 2026-12-16 */
-:root{--ink:#0b1f35;--ink-2:#0d2742;--ink-3:#12304f;--line:rgba(255,255,255,.08);--white:#f4f2ec;--silver:#c9c6bd;--silver-dim:#8d8a82;--gold:#e8e8e8;--radius:14px;--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",-apple-system,Segoe UI,sans-serif;--obsidian:#0b1f35;--hairline:rgba(255,255,255,.08);--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Inter",-apple-system,Segoe UI,sans-serif}
+:root{--ink:#2a1a12;--ink-2:#0d2742;--ink-3:#12304f;--line:rgba(255,255,255,.08);--white:#f4f2ec;--silver:#c9c6bd;--silver-dim:#8d8a82;--gold:#e8e8e8;--radius:14px;--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",-apple-system,Segoe UI,sans-serif;--obsidian:#2a1a12;--hairline:rgba(255,255,255,.08);--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Inter",-apple-system,Segoe UI,sans-serif}
 body{background:var(--ink)!important;color:var(--white);font-family:var(--font-sans)!important;font-size:1rem;line-height:1.65}
 h1,h2,h3,h4{font-family:var(--font-serif)!important;font-weight:600;line-height:1.15}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.7rem;border-radius:999px!important;font-weight:600;font-size:.95rem;letter-spacing:.02em}
 .btn-primary{background:var(--gold);color:var(--ink)}
 .btn-ghost{border:1px solid rgba(244,242,236,.28);color:var(--white);background:transparent}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
-.site-header{background:rgba(11,31,53,.94)!important;border-bottom:1px solid var(--line)}
+.site-header{background:rgba(42,26,18,.94)!important;border-bottom:1px solid var(--line)}
 .brand{gap:.85rem}
 .brand img{filter:drop-shadow(0 2px 8px rgba(255,255,255,.25))}
 .brand-text{font-family:var(--font-serif)!important;font-weight:700;white-space:nowrap}
@@ -665,7 +665,7 @@ input,textarea,select{font-family:var(--font-sans);border-radius:10px}
 /* homepage-unified */
 
 :root{
-  --ink:#0b1f35;
+  --ink:#2a1a12;
   --ink-2:#0d2742;
   --ink-3:#12304f;
   --line:rgba(255,255,255,.08);
@@ -713,7 +713,7 @@ h3{font-size:1.45rem}
 
 /* ---------- Header ---------- */
 .site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);
-  background:rgba(11,31,53,.94);border-bottom:1px solid var(--line)}
+  background:rgba(42,26,18,.94);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;
   width:min(1280px,94%);margin-inline:auto;padding:.8rem 0;gap:1rem}
 .brand{display:flex;align-items:center;gap:.85rem;min-width:0}
@@ -764,7 +764,7 @@ h3{font-size:1.45rem}
   radial-gradient(400px 260px at 50% 40%,rgba(255,255,255,.12),transparent 70%),var(--ink-3);
   display:flex;align-items:flex-end;padding:1.2rem}
 .media-panel .tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--silver-dim);background:rgba(11,31,53,.7);border:1px solid var(--line);
+  color:var(--silver-dim);background:rgba(42,26,18,.7);border:1px solid var(--line);
   padding:.45rem .9rem;border-radius:999px}
 
 /* ---------- Pillars ---------- */
@@ -932,8 +932,8 @@ h3{font-size:1.45rem}
 
 
 /* Version A uniform black, boardroom hero, 3D glass (2026-12-16) */
-body{background:#0b1f35!important}
-.hero{background:linear-gradient(90deg,rgba(11,31,53,.90) 0%,rgba(11,31,53,.66) 46%,rgba(11,31,53,.30) 100%),linear-gradient(0deg,#0b1f35 2%,rgba(0,0,0,0) 45%),none center/cover no-repeat!important}
+body{background:#2a1a12!important}
+.hero{background:linear-gradient(90deg,rgba(42,26,18,.90) 0%,rgba(42,26,18,.66) 46%,rgba(42,26,18,.30) 100%),linear-gradient(0deg,#2a1a12 2%,rgba(0,0,0,0) 45%),none center/cover no-repeat!important}
 .hero h1{text-shadow:0 6px 34px rgba(0,0,0,.7)}
 .partner-card,.pillar,.stat,.card{backdrop-filter:blur(8px);box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);transform:perspective(900px) translateZ(0);transition:transform .35s ease,border-color .35s ease}
 .partner-card:hover,.pillar:hover{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-5px)}
@@ -941,9 +941,9 @@ body{background:#0b1f35!important}
 
 .partner-card{background:linear-gradient(145deg,#10243d,#0a1626 55%,#132f4d)!important;border:1px solid rgba(120,180,255,.35)!important}
 .partner-card h3{color:#fff!important}
-.partner-card .partner-tag,.partner-card p{color:#cfe3ff!important}
+.partner-card .partner-tag,.partner-card p{color:#ffd9a8!important}
 .pillar{background:linear-gradient(145deg,#0e2036,#081426)!important;border:1px solid rgba(120,180,255,.25)!important}
 
-.brand-text span{color:#cfe3ff!important;opacity:1!important}
+.brand-text span{color:#ffd9a8!important;opacity:1!important}
 
-.site-header{background:#0b1f35!important}.hero{background:#0b1f35!important}body{background:#0b1f35!important}
+.site-header{background:#2a1a12!important}.hero{background:#2a1a12!important}body{background:#2a1a12!important}
