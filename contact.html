@@ -94,7 +94,7 @@
         Ireland</p>
 
         <h3 style="margin-top:2rem;">General Enquiries</h3>
-        <p>Email: [insert contact email]<br>
+        <p>Email: <a href="mailto:gbcongroup@gmail.com">gbcongroup@gmail.com</a><br>
         Phone: [insert contact number]</p>
 
         <h3 style="margin-top:2rem;">Company Registration</h3>
@@ -199,5 +199,8 @@
 </div>
 
 <script src="js/main.js"></script>
+<script>
+document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return;}var v=function(id){return document.getElementById(id).value.trim();};var subject='Enquiry — GB Consultancy Group';var body='Name: '+v('full-name')+'\nEmail: '+v('email')+'\nCompany / Organisation: '+v('company')+'\nCountry: '+v('country')+'\n\n'+v('message');window.location.href='mailto:gbcongroup@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
+</script>
 </body>
 </html>
