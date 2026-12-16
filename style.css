@@ -582,7 +582,7 @@ textarea { resize: vertical; min-height: 130px; }
 }
 @media(max-width:760px){
  .nav{width:min(1280px,96%);padding:.65rem 0;justify-content:space-between}
- .brand img{height:46px!important}
+ .brand img{height:66px!important}
  .brand-text{font-size:.95rem}
  .brand-text span{font-size:.52rem;letter-spacing:.14em}
  .nav-toggle{display:none!important}
@@ -594,25 +594,55 @@ textarea { resize: vertical; min-height: 130px; }
  .footer-grid>div:first-child{margin-top:-1.2rem}
 }
 
-/* Header redesign 2026-12-16: centred brand, Enquire right, even nav bar */
-.nav{display:grid!important;grid-template-columns:1fr auto 1fr;grid-template-areas:"spacer brand cta" "links links links";align-items:center;justify-content:stretch;height:auto!important;padding-top:.9rem!important;padding-bottom:.7rem!important;row-gap:.6rem;flex-wrap:initial}
-.brand{grid-area:brand;justify-self:center;margin:0!important;flex-direction:column;align-items:center;text-align:center;gap:.35rem}
-.brand img{height:74px!important;width:auto}
-.brand-text{font-size:1.55rem!important;text-align:center;line-height:1.05}
-.brand-text span{font-size:.68rem!important;letter-spacing:.24em!important;text-align:center;text-transform:uppercase;margin-top:.3rem}
-.nav-cta{grid-area:cta;justify-self:end;align-self:center}
+/* Header revert 2026-12-16: brand left, nav centred, Enquire right on same line */
+.nav{display:flex!important;align-items:center;justify-content:space-between;height:auto!important;min-height:72px;padding-top:.55rem!important;padding-bottom:.55rem!important;row-gap:.35rem;flex-wrap:wrap}
+.brand{justify-self:auto;margin:0!important;flex-direction:row;align-items:center;text-align:left;gap:.75rem;flex:0 0 auto}
+.brand img{height:66px!important;width:auto}
+.brand-text{font-size:1.15rem!important;text-align:left;line-height:1.1}
+.brand-text span{font-size:.62rem!important;letter-spacing:.14em!important;text-align:left;text-transform:none;margin-top:2px}
+.nav-cta{justify-self:auto;align-self:center;flex:0 0 auto;margin-left:auto}
 .nav-cta .btn{display:inline-block!important;white-space:nowrap}
 .nav-toggle{display:none!important}
-.nav-links{grid-area:links;justify-self:center;position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;align-items:center;gap:.15rem .4rem;opacity:1!important;pointer-events:auto!important;transform:none!important;background:transparent!important;border:0!important;padding:0!important}
+.nav-links{justify-self:auto;position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;align-items:center;gap:.15rem .4rem;opacity:1!important;pointer-events:auto!important;transform:none!important;background:transparent!important;border:0!important;padding:0!important;flex:1 1 auto}
 .nav-links li{flex:0 0 auto}
-.nav-links a{white-space:nowrap;display:inline-block;padding:.45rem .7rem!important;font-size:.92rem}
+.nav-links a{white-space:nowrap;display:inline-block;padding:.45rem .6rem!important;font-size:.9rem}
+@media(max-width:1120px){
+ .nav-links{order:3;flex:1 1 100%}
+}
 @media(max-width:760px){
- .nav{grid-template-columns:1fr auto 1fr;grid-template-areas:"spacer brand cta" "links links links";padding-top:.7rem!important}
- .brand{justify-self:center}
- .brand img{height:56px!important}
- .brand-text{font-size:1.08rem!important}
- .brand-text span{font-size:.54rem!important;letter-spacing:.18em!important}
+ .nav{min-height:64px;padding-top:.45rem!important}
+ .brand img{height:42px!important}
+ .brand-text{font-size:.95rem!important}
+ .brand-text span{font-size:.54rem!important;letter-spacing:.12em!important}
  .nav-cta .btn{padding:.42rem .65rem!important;font-size:.78rem}
  .nav-links{gap:.05rem .15rem}
  .nav-links a{padding:.4rem .45rem!important;font-size:.8rem}
 }
+
+/* Unify subpages with homepage 2026-12-16 */
+:root{--ink:#0b0e13;--ink-2:#11151d;--ink-3:#181d27;--line:rgba(255,255,255,.08);--white:#f4f2ec;--silver:#c9c6bd;--silver-dim:#8d8a82;--gold:#c9a45c;--radius:14px;--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",-apple-system,Segoe UI,sans-serif;--obsidian:#0b0e13;--hairline:rgba(255,255,255,.08);--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Inter",-apple-system,Segoe UI,sans-serif}
+body{background:var(--ink)!important;color:var(--white);font-family:var(--font-sans)!important;font-size:1rem;line-height:1.65}
+h1,h2,h3,h4{font-family:var(--font-serif)!important;font-weight:600;line-height:1.15}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.7rem;border-radius:999px!important;font-weight:600;font-size:.95rem;letter-spacing:.02em}
+.btn-primary{background:var(--gold);color:var(--ink)}
+.btn-ghost{border:1px solid rgba(244,242,236,.28);color:var(--white);background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.site-header{background:rgba(11,14,19,.78)!important;border-bottom:1px solid var(--line)}
+.brand{gap:.85rem}
+.brand img{filter:drop-shadow(0 2px 8px rgba(201,164,92,.25))}
+.brand-text{font-family:var(--font-serif)!important;font-weight:700;white-space:nowrap}
+.brand-text span{font-family:var(--font-sans)!important;font-weight:500;letter-spacing:.22em!important;text-transform:uppercase;color:var(--silver-dim)}
+.nav-links a{border-radius:8px;color:var(--silver)}
+.nav-links a:hover{color:var(--white);background:rgba(255,255,255,.05)}
+.nav-links a[aria-current="page"]{color:var(--gold)}
+.nav-links a[aria-current="page"]::after{display:none}
+.nav-cta .btn{padding:.55rem 1.3rem;font-size:.88rem}
+.site-footer{border-top:1px solid var(--line);background:var(--ink-2)!important;padding:4rem 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;padding-bottom:3rem}
+.footer-legal{font-size:.8rem;color:var(--silver-dim)}
+.site-footer li a{font-size:.9rem;color:var(--silver)}
+.site-footer li a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid var(--line);color:var(--silver-dim);font-size:.78rem}
+label{font-family:var(--font-sans)}
+input,textarea,select{font-family:var(--font-sans);border-radius:10px}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:2.2rem}}
