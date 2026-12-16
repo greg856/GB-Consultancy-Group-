@@ -646,3 +646,18 @@ h1,h2,h3,h4{font-family:var(--font-serif)!important;font-weight:600;line-height:
 label{font-family:var(--font-sans)}
 input,textarea,select{font-family:var(--font-sans);border-radius:10px}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:2.2rem}}
+
+/* Header tune 2026-12-16: logo left corner fitted to bar, brand text larger/centred at Enquire height */
+.nav{min-height:84px!important;align-items:center!important}
+.brand{flex:1 1 auto!important;justify-content:flex-start!important;align-items:center!important;gap:1rem!important;min-width:0}
+.brand img{height:64px!important;width:auto!important;flex:0 0 auto}
+.brand-text{font-size:1.5rem!important;line-height:1.05!important;text-align:center!important;margin:0 auto!important}
+.brand-text span{display:block;font-size:.8rem!important;letter-spacing:.18em!important;text-align:center!important;margin-top:4px!important}
+.nav-cta{align-self:center!important;margin-left:auto!important}
+@media(max-width:760px){
+ .nav{min-height:72px!important}
+ .brand{gap:.6rem!important}
+ .brand img{height:50px!important}
+ .brand-text{font-size:1.12rem!important}
+ .brand-text span{font-size:.6rem!important;letter-spacing:.12em!important}
+}
