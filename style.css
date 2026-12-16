@@ -593,3 +593,26 @@ textarea { resize: vertical; min-height: 130px; }
  .footer-grid{gap:2.2rem}
  .footer-grid>div:first-child{margin-top:-1.2rem}
 }
+
+/* Header redesign 2026-12-16: centred brand, Enquire right, even nav bar */
+.nav{display:grid!important;grid-template-columns:1fr auto 1fr;grid-template-areas:"spacer brand cta" "links links links";align-items:center;justify-content:stretch;height:auto!important;padding-top:.9rem!important;padding-bottom:.7rem!important;row-gap:.6rem;flex-wrap:initial}
+.brand{grid-area:brand;justify-self:center;margin:0!important;flex-direction:column;align-items:center;text-align:center;gap:.35rem}
+.brand img{height:74px!important;width:auto}
+.brand-text{font-size:1.55rem!important;text-align:center;line-height:1.05}
+.brand-text span{font-size:.68rem!important;letter-spacing:.24em!important;text-align:center;text-transform:uppercase;margin-top:.3rem}
+.nav-cta{grid-area:cta;justify-self:end;align-self:center}
+.nav-cta .btn{display:inline-block!important;white-space:nowrap}
+.nav-toggle{display:none!important}
+.nav-links{grid-area:links;justify-self:center;position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;align-items:center;gap:.15rem .4rem;opacity:1!important;pointer-events:auto!important;transform:none!important;background:transparent!important;border:0!important;padding:0!important}
+.nav-links li{flex:0 0 auto}
+.nav-links a{white-space:nowrap;display:inline-block;padding:.45rem .7rem!important;font-size:.92rem}
+@media(max-width:760px){
+ .nav{grid-template-columns:1fr auto 1fr;grid-template-areas:"spacer brand cta" "links links links";padding-top:.7rem!important}
+ .brand{justify-self:center}
+ .brand img{height:56px!important}
+ .brand-text{font-size:1.08rem!important}
+ .brand-text span{font-size:.54rem!important;letter-spacing:.18em!important}
+ .nav-cta .btn{padding:.42rem .65rem!important;font-size:.78rem}
+ .nav-links{gap:.05rem .15rem}
+ .nav-links a{padding:.4rem .45rem!important;font-size:.8rem}
+}
