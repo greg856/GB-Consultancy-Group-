@@ -1,0 +1,22 @@
+{
+  "name": "GB Consultancy Group",
+  "short_name": "GB Consultancy",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#2a1a12",
+  "theme_color": "#2a1a12",
+  "icons": [
+    {
+      "src": "icon-black.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-white.png",
+      "sizes": "713x482",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
