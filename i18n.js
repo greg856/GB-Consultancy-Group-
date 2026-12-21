@@ -76,7 +76,15 @@ style.textContent=
 "@media(max-width:980px){.topbar nav a{display:none!important}}"+
 "@media(max-width:760px){.topbar{gap:12px!important;padding:12px 16px!important;padding-right:150px!important}.topbar .gb-lang{top:12px;right:16px}.site-header{padding-top:52px}.site-header .gb-lang{top:8px}.nav{padding-right:var(--gutter,20px)!important}}"+
 "html[lang=ar] *{letter-spacing:0!important;text-transform:none!important}"+
-"html[dir=rtl] body{text-align:right}";
+"html[dir=rtl] body{text-align:right}"+
+"html,body{overflow-x:clip!important;max-width:100%!important}"+
+"body *{overflow-wrap:break-word}"+
+".topbar{left:0!important;right:0!important;width:100%!important;max-width:100vw!important;box-sizing:border-box!important}"+
+".gb-lang{width:118px!important;max-width:118px!important;box-sizing:border-box!important;margin:0!important;transform:none!important}"+
+".gb-lang-btn{width:100%!important;max-width:118px!important}"+
+".topbar .gb-lang{right:clamp(18px,4vw,52px)!important;left:auto!important}"+
+".site-header .gb-lang{right:var(--gutter,20px)!important;left:auto!important}"+
+"@media(max-width:760px){.topbar .gb-lang{right:16px!important}.site-header .gb-lang{right:16px!important}}";
 document.head.appendChild(style);
 function init(){
   /* Language button is pinned absolute top-right by CSS; nothing to move. */
