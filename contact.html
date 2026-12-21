@@ -214,6 +214,6 @@ body{background:linear-gradient(rgba(42,26,18,.78),rgba(42,26,18,.88)),url('data
 <script>
 document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return;}var v=function(id){return document.getElementById(id).value.trim();};var subject='Enquiry — GB Consultancy Group';var body='Name: '+v('full-name')+'\nEmail: '+v('email')+'\nCompany / Organisation: '+v('company')+'\nCountry: '+v('country')+'\n\n'+v('message');window.location.href='mailto:gbcongroup@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
 </script>
-<script src="i18n.js"></script>
+<script src="i18n.js?v=20261221-2"></script>
 </body>
 </html>
