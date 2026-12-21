@@ -54,36 +54,32 @@ function apply(lang){
 var style=document.createElement("style");
 style.textContent=
 ".gb-lang{position:relative;display:inline-block}"+
-".gb-lang-btn{appearance:none;background:transparent;border:1px solid rgba(196,154,108,.55);color:#e8dcc8;font:inherit;font-size:13px;letter-spacing:.04em;padding:8px 14px;min-height:38px;cursor:pointer;border-radius:999px;display:inline-flex;align-items:center;gap:8px;transition:color .2s,border-color .2s,background .2s}"+
+".gb-lang-btn{appearance:none;background:transparent;border:1px solid rgba(196,154,108,.55);color:#e8dcc8;font:inherit;font-size:13px;letter-spacing:.04em;padding:8px 14px;min-height:38px;width:118px;box-sizing:border-box;cursor:pointer;border-radius:999px;display:inline-flex;align-items:center;justify-content:space-between;gap:8px;white-space:nowrap;transition:color .2s,border-color .2s,background .2s}"+
 ".gb-lang-btn:hover,.gb-lang-btn[aria-expanded=true]{color:#d8ab74;border-color:rgba(216,171,116,.9)}"+
 ".gb-lang-chev{font-size:11px;color:#c49a6c;transition:transform .2s}"+
 ".gb-lang-btn[aria-expanded=true] .gb-lang-chev{transform:rotate(180deg)}"+
-".gb-lang-menu{position:absolute;top:calc(100% + 8px);inset-inline-end:0;z-index:999;min-width:170px;margin:0;padding:6px;list-style:none;background:#171310;border:1px solid rgba(196,154,108,.45);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.55)}"+
+".gb-lang-menu{position:absolute;top:calc(100% + 8px);right:0;left:auto;z-index:999;min-width:170px;margin:0;padding:6px;list-style:none;background:#171310;border:1px solid rgba(196,154,108,.45);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.55)}"+
 ".gb-lang-menu[hidden]{display:none}"+
 ".gb-lang-menu li{margin:0;padding:0}"+
 ".gb-lang-menu button{appearance:none;width:100%;text-align:start;background:transparent;border:0;color:#e8dcc8;font:inherit;font-size:14px;padding:10px 12px;min-height:42px;cursor:pointer;border-radius:9px;transition:background .15s,color .15s}"+
 ".gb-lang-menu button:hover{background:rgba(196,154,108,.16);color:#d8ab74}"+
 ".gb-lang-menu button.gb-lang-on{background:#c49a6c;color:#0d0b09;font-weight:600}"+
-".gb-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px;margin-left:auto;flex:0 0 auto}"+
-"div.nav-cta{flex-direction:column!important;align-items:flex-end!important;gap:8px!important;margin-left:auto!important}"+
-"div.nav-cta .btn{order:1}div.nav-cta .gb-lang{order:2}"+
+".topbar{flex-wrap:nowrap!important;padding-right:calc(clamp(18px,4vw,52px) + 134px)!important}"+
+".topbar .brand{min-width:0}"+
+".topbar .gb-lang{position:absolute;top:16px;right:clamp(18px,4vw,52px);z-index:60}"+
+".nav{position:relative;padding-right:calc(var(--gutter,20px) + 134px)!important}"+
+".site-header .gb-lang{position:absolute;top:16px;right:var(--gutter,20px);z-index:60}"+
+"div.nav-cta{margin-left:auto}"+
 ".topbar,.site-header,.nav{overflow:visible!important;direction:ltr}"+
 ".gb-lang-menu{max-height:min(72vh,360px);overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;z-index:9999}"+
 "html[lang=ar] .gb-lang-menu button{text-align:right}"+
-"@media(max-width:760px){.topbar{flex-wrap:nowrap!important;gap:12px!important;padding:12px 16px!important}.topbar .brand{min-width:0}.gb-right{gap:6px}}"+
+"@media(max-width:980px){.topbar nav a{display:none!important}}"+
+"@media(max-width:760px){.topbar{gap:12px!important;padding:12px 16px!important;padding-right:150px!important}.topbar .gb-lang{top:12px;right:16px}.site-header{padding-top:52px}.site-header .gb-lang{top:8px}.nav{padding-right:var(--gutter,20px)!important}}"+
 "html[lang=ar] *{letter-spacing:0!important;text-transform:none!important}"+
 "html[dir=rtl] body{text-align:right}";
 document.head.appendChild(style);
 function init(){
-  /* Language button directly under Enquire, right side, every language */
-  var topbar=document.querySelector(".topbar");
-  if(topbar){
-    var cta=topbar.querySelector("a.nav-cta"), langBox=topbar.querySelector(".gb-lang");
-    if(cta && langBox){
-      var right=document.createElement("div"); right.className="gb-right";
-      topbar.appendChild(right); right.appendChild(cta); right.appendChild(langBox);
-    }
-  }
+  /* Language button is pinned absolute top-right by CSS; nothing to move. */
   document.querySelectorAll(".gb-lang-menu").forEach(function(menu){
     LANGS.forEach(function(l){
       var b=menu.querySelector('button[data-lang="'+l+'"]');
